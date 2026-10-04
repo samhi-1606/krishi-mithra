@@ -153,7 +153,7 @@ The frontend will be available at:
 
 `http://localhost:5173`
 
-## ⚙️ Environment Variables
+**Environment Variables**
 
 Some services may require environment variables to work properly.
 
@@ -215,5 +215,5 @@ We believe technology can make a real difference in agriculture when it is desig
 
 Krishi Mithra is our attempt to bring useful digital tools, agricultural information, and smarter decision-making together in one place.
 
-**Krishi Mithra – Growing Smarter, Farming Better.** 🌾
+**Krishi Mithra – Growing Smarter, Farming Better.** 
 
